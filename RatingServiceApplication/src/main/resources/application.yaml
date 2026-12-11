@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: RatingServiceApplication
+
+  config:
+    import: optional:file:.env[.properties]
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${PG_DB}
+    username: ${PG_USER}
+    password: ${PG_PASS}
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8081
